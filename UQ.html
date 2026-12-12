@@ -32,7 +32,13 @@
 			<script src="vendor/html5shiv.js"></script>
 			<script src="vendor/respond.js"></script>
 		<![endif]-->	
-	</head>
+			<style>
+		.glance {display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 10px 0 60px; padding: 36px 0; border-top: 1px solid rgba(255,255,255,.15); border-bottom: 1px solid rgba(255,255,255,.15);}
+		.glance h6 {font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,.5); margin-bottom: 12px;}
+		.glance p {font-size: 18px; line-height: 1.55; margin: 0;}
+		@media (max-width: 767px) {.glance {grid-template-columns: 1fr; gap: 24px;}}
+	</style>
+</head>
 
 	<body>
 		<div class="h-100 dark-bg">
@@ -117,7 +123,12 @@
 				<div class="container">
 					<div class="row">
 						<div class="col-xl-9 m-auto">
-							<h6 data-aos="fade-up" class="sub-heading">overview</h6>
+							<div class="glance" data-aos="fade-up">
+							<div><h6>Scope</h6><p>2021 to 2022. Led the design system and internal design services for every product team, with 3 direct reports.</p></div>
+							<div><h6>My decisions</h6><p>Rebuilt the Figma system to match what the platform could actually do, and trained non-designers to run their own UX sessions.</p></div>
+							<div><h6>Result</h6><p>Every product team worked from the system. Unqork grew 250%+ to a $2B valuation over the same period.</p></div>
+						</div>
+						<h6 data-aos="fade-up" class="sub-heading">overview</h6>
 							<h3 data-aos="fade-up" class="title font-recoleta">About Unqork</h3>
 							<p data-aos="fade-up">Unqork is an enterprise software company based in New York that offers a no-code platform-as-a-service (PaaS) for building enterprise applications. It serves organizations in finance, insurance, healthcare, and government.
 							</p>
@@ -142,6 +153,8 @@
 								</div>
 								<h3 data-aos="fade-up" class="title font-recoleta">Training & Development</h3>
 								<p  data-aos="fade-up">I also trained staff across the company to run UX sessions themselves. I built and delivered a curriculum covering UX fundamentals, design thinking, and how to facilitate a productive session, so teams outside design could put users at the center of their own problem solving.</p>
+							<h3 data-aos="fade-up" class="title font-recoleta">What Broke &amp; What I Changed</h3>
+								<p  data-aos="fade-up">The design system no longer matched what the platform could actually do, and its documentation was incomplete. I rebuilt the system around real platform capabilities, filled in the documentation, and tightened the process so it stayed in sync.</p>
 							</div> <!-- /.border-block -->
 							<h6   data-aos="fade-up"class="sub-heading">Result</h6>
 							<h3  data-aos="fade-up" class="title font-recoleta">Design Systems at Scale</h3>
